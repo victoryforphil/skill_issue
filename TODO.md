@@ -3,7 +3,7 @@
 
 - [ ] Git
     - [x] [Git Commit Format / Template](git/vfp-git-commit-format/SKILL.md)
-    - [ ] Git PR Format / Template'
+    - [x] [Git PR Format / Template](git/vfp-git-pr-format/SKILL.md)
     - [ ] Git controls over when to push
     - [ ] Git controls over how often to commit (main vs pr)
     - [ ] GH CLI -> git fallback
@@ -22,7 +22,6 @@
 - [ ] Common Practices
     - [ ] Docs folder location
     - [ ] Docs extensions (ie .plan.md)
-    - [x] [Ask when not sure](practices/vfp-practices-ask-when-not-sure/SKILL.md)
     - [ ] Ideally make skills generic / non system specific unless relevent to the skill
 - [ ] Style
     - [ ] Writing
@@ -47,6 +46,7 @@
         - [ ] Python
 
 - [ ] Flows
+    - [x] [Ask when not sure](flows/vfp-flows-ask-when-not-sure/SKILL.md)
     - [ ] Rapid Development / Fix
     - [ ] Sub Agent w/ reviewer
     - [ ] External Harness (A2A)

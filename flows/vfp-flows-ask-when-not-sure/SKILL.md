@@ -1,10 +1,10 @@
 ---
-hash: "98f52c9d882d381c504037b833794a0cad7d6ccfe6ecb06ef291b5e70799e79b"
-name: vfp-practices-ask-when-not-sure
+hash: "9203420c731bf1f37f24d7a741b1b3edbee9b2c0ee4e22abef263bf38e30aa94"
+name: vfp-flows-ask-when-not-sure
 description: Use whenever you are unsure how to proceed or would need to make an assumption.
 ---
 
-# Practices // Ask When Not Sure
+# Flows // Ask When Not Sure
 
 Before acting, load `[ALWAYS]` links and read all amendments as current rules or context.
 
