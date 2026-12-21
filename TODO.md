@@ -22,7 +22,7 @@
 - [ ] Common Practices
     - [ ] Docs folder location
     - [ ] Docs extensions (ie .plan.md)
-    - [ ] Ask when not sure
+    - [x] [Ask when not sure](practices/vfp-practices-ask-when-not-sure/SKILL.md)
     - [ ] Ideally make skills generic / non system specific unless relevent to the skill
 - [ ] Style
     - [ ] Writing
