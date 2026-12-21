@@ -2,7 +2,7 @@
 
 
 - [ ] Git
-    - [ ] Git Commit Format / Template
+    - [x] [Git Commit Format / Template](git/vfp-git-commit-format/SKILL.md)
     - [ ] Git PR Format / Template'
     - [ ] Git controls over when to push
     - [ ] Git controls over how often to commit (main vs pr)
