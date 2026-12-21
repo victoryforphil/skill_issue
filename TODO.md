@@ -1,0 +1,61 @@
+# SKILLS TODO (to make)
+
+
+- [ ] Git
+    - [ ] Git Commit Format / Template
+    - [ ] Git PR Format / Template'
+    - [ ] Git controls over when to push
+    - [ ] Git controls over how often to commit (main vs pr)
+    - [ ] GH CLI -> git fallback
+- [ ] Meta
+    - [ ] Other Harnesses
+    - [ ] [Skill Locations](meta/vfp-meta-skill-author/SKILL.md#skill-locations)
+    - [ ] [Skill Writing / Template / Naming](meta/vfp-meta-skill-author/SKILL.md#skill-writing)
+    - [ ] Skill Self Improvement (w/ asking)
+    - [ ] Memory System
+    - [ ] Preferences
+    - [ ] Machine context skill: track local paths, usernames, symlinks, and harness settings separately from shared guidance
+    - [x] [Shared markers for instructions, edge cases, examples, and linked skills](meta/vfp-meta-markers/SKILL.md)
+    - [ ] Facts / Terms
+        - [ ] Term: VFP
+        - [ ] Fact: User info 
+- [ ] Common Practices
+    - [ ] Docs folder location
+    - [ ] Docs extensions (ie .plan.md)
+    - [ ] Ask when not sure
+    - [ ] Ideally make skills generic / non system specific unless relevent to the skill
+- [ ] Style
+    - [ ] Writing
+        - [ ] Writing Style (responses)
+        - [ ] Writing Style (plans)
+        - [ ] Writing Styles (docs)
+        - [ ] Writing Syles (handoff)
+    - [ ] Coding
+        - [ ] Favor updates 
+        - [ ] LOC Reduction
+        - [ ] Test whats useful
+        - [ ] Follow Existing Patterns
+        - [ ] Generic
+            - [ ] Struct per file
+            - [ ] LOC Limits
+            - [ ] Code Reuse
+        - [ ] Rust
+            - [ ] Use module directory system
+            - [ ] Test in same struct or mod.rs for intergration
+            - [ ] Struct per file
+            - [ ] Favor member functions and a struct over free-floating
+        - [ ] Python
+
+- [ ] Flows
+    - [ ] Rapid Development / Fix
+    - [ ] Sub Agent w/ reviewer
+    - [ ] External Harness (A2A)
+    - [x] [A/B compare](flows/vfp-flows-autonomous-vs-iterative/SKILL.md#ab-comparison)
+    - [x] [Autonomous vs Iterative](flows/vfp-flows-autonomous-vs-iterative/SKILL.md)
+    - [ ] LOC Reduction / Adversiarial Review
+    - [ ] Generation based development
+    - [ ] Rule Based Review w/ sub agents
+    - [ ] Skill apply
+- [ ] Skills
+    - [ ] Agent to Agent 
+    - [ ] Handoff
