@@ -1,7 +1,7 @@
 ---
-hash: "b926f45a370a52667a3579b57f80501c9562f4d27cf33dd35dac312fde7b6050"
+hash: "0ffddbb1a87727c5e21b221ffadf73c50398af05019de577ee33ebd3b59cbb2f"
 name: vfp-meta-skill-author
-description: Use when creating or revising VFP skills.
+description: Use when naming, writing, or revising VFP skills with the shared template.
 ---
 
 # VFP // Skill Author
@@ -12,17 +12,9 @@ Before acting, load `[ALWAYS]` links and read all amendments as current rules or
 
 ## Overview
 
-- One source, one name, shared across harnesses.
+- VFP skills share a naming convention, writing style, and template.
 
 ## Rules
-
-### Skill Locations
-
-- [MUST] Honor the requested destination. Ask if scope is unclear.
-- [PREFER] Install shared skills at `~/.agents/skills/<name>/SKILL.md`. Keep the layout flat for OMP.
-  - > [EDGE_CASE] If `~/.agent/skills/` exists, check its target. Write shared skills to the plural path.
-- [MUST] Check configuration and symlinks before assuming a harness directory is private.
-- [NEVER] Merge or delete skills without permission.
 
 ### Skill Naming
 
@@ -36,6 +28,7 @@ Before acting, load `[ALWAYS]` links and read all amendments as current rules or
 
 ### Skill Template
 
+- [MUST] Consult [[meta/vfp-meta-skill-locations/SKILL|vfp-meta-skill-locations]] only when locating a skill or choosing its destination.
 - [MUST] Copy [skill.template.md](./skill.template.md) as `SKILL.md`. Keep `---` between header, body, and footer.
 - [MUST] Reserve Overview for human context. Group agent instructions under Rules by topic or stage (`###`).
 - [PREFER] Keep Prerequisites, Validation, and Reporting only when useful. Rename groups freely.
@@ -65,16 +58,12 @@ Before acting, load `[ALWAYS]` links and read all amendments as current rules or
 
 ## Additional Context
 
-- [Codex](https://developers.openai.com/codex/skills): `~/.agents/skills/` (shared).
-- [Claude Code](https://code.claude.com/docs/en/skills): `~/.claude/skills/`.
-- [OpenCode](https://opencode.ai/docs/skills): `~/.config/opencode/skills/`.
-- [Pi](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/skills.md): `~/.pi/agent/skills/`.
-- [OMP](https://omp.sh/docs/extend): `~/.omp/agent/skills/`.
 - [Obsidian link syntax](https://help.obsidian.md/links)
 
 ## Linked Skills
 
 - [ALWAYS] [[meta/vfp-meta-markers/SKILL|vfp-meta-markers]] — Interpret markers.
+- [ON DEMAND] [[meta/vfp-meta-skill-locations/SKILL|vfp-meta-skill-locations]] — Find a skill or choose where to install it.
 
 ## Amendments
 

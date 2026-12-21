@@ -9,8 +9,8 @@
     - [ ] GH CLI -> git fallback
 - [ ] Meta
     - [ ] Other Harnesses
-    - [ ] [Skill Locations](meta/vfp-meta-skill-author/SKILL.md#skill-locations)
-    - [ ] [Skill Writing / Template / Naming](meta/vfp-meta-skill-author/SKILL.md#skill-writing)
+    - [x] [Skill Locations](meta/vfp-meta-skill-locations/SKILL.md)
+    - [x] [Skill Writing / Template / Naming](meta/vfp-meta-skill-author/SKILL.md)
     - [ ] Skill Self Improvement (w/ asking)
     - [ ] Memory System
     - [ ] Preferences
