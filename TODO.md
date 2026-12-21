@@ -50,8 +50,8 @@
     - [ ] Rapid Development / Fix
     - [ ] Sub Agent w/ reviewer
     - [ ] External Harness (A2A)
-    - [x] [A/B compare](flows/vfp-flows-autonomous-vs-iterative/SKILL.md#ab-comparison)
-    - [x] [Autonomous vs Iterative](flows/vfp-flows-autonomous-vs-iterative/SKILL.md)
+    - [ ] [A/B compare](flows/vfp-flows-autonomous-vs-iterative/SKILL.md#ab-comparison)
+    - [ ] [Autonomous vs Iterative](flows/vfp-flows-autonomous-vs-iterative/SKILL.md)
     - [ ] LOC Reduction / Adversiarial Review
     - [ ] Generation based development
     - [ ] Rule Based Review w/ sub agents
